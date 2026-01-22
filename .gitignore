@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+runs_ae_vae_mvtec/
+*.pt
+*.pth
+*.tar
+*.tar.xz
+data/
